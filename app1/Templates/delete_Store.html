@@ -1,0 +1,26 @@
+{% extends 'extras/navegacion.html' %}
+
+{% load static %}
+
+{% block pag %}
+
+
+<h2>Eliminar Store</h2>
+
+<form method="POST">
+    {% csrf_token %}
+    <label>Nombre del Store:</label>
+    <input type="text" name="kword" class="form-control">
+    <button class="btn btn-danger mt-3">Eliminar</button>
+</form>
+
+<hr>
+
+{% if mensaje %}
+    <p style="color: green;">{{ mensaje }}</p>
+{% endif %}
+{% if error %}
+    <p style="color: red;">{{ error }}</p>
+{% endif %}
+
+{% endblock %}

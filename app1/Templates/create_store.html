@@ -1,0 +1,20 @@
+{% extends 'extras/navegacion.html' %}
+
+{% block pag %}
+<title>Create Store</title>
+
+<h1>Crear una nueva Tienda (Store)</h1>
+
+<form method="POST">
+    {% csrf_token %}
+
+    {{ forms.name.label_tag }} {{ forms.name }}
+    <br><br>
+
+    {{ forms.description.label_tag }} {{ forms.description }}
+    <br><br>
+
+    <button class="btn">Save</button>
+</form>
+
+{% endblock %}
